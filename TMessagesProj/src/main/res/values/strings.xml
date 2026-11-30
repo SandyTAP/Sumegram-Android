@@ -9611,7 +9611,7 @@
     <string name="GiftOnchainRowNetworkFee">Network fee</string>
     <string name="GiftOnchainRowBuyer">Buyer</string>
     <string name="GiftOnchainOnSaleFor">On sale for %s</string>
-    <string name="GiftOnchainErrorUnsupported">This transaction can’t be signed by this version of Telegram. Please update the app.</string>
+    <string name="GiftOnchainErrorUnsupported">This transaction can’t be signed by this version of SumeGram. Please update the app.</string>
     <string name="GiftOnchainOfferErrorTitle">Offer</string>
     <string name="GiftOnchainGramAmount">%s Gram</string>
     <string name="GiftOnchainNetworkFee">Network fee: %s.</string>
